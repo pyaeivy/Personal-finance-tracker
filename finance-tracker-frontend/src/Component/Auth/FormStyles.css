@@ -1,0 +1,41 @@
+/* #register{
+    visibility: hidden;
+} */
+/* #login{
+    visibility: hidden;
+} */
+
+#toggle-box::before{
+    content: '';
+    position: absolute;
+    right: -260%;
+    width: 300%;
+    height: 100%;
+    background-color: #7494ec;
+    border-radius: 150px;
+    z-index: 2;
+}
+
+.animate-overlay{
+    position: absolute;
+    top: 0;
+    height: 100%;
+    animation: sweepOverlay 1.5s ease-in-out forwards;
+    z-index: 50;
+    border-radius: 1rem;
+}
+
+@keyframes sweepOverlay {
+    0%{
+        transform: translateX(100%);
+        transform-origin: right;
+    }
+    50%{
+        transform: translateX(0);
+        transform-origin: left;
+    }
+    100%{
+        transform: translateX(-100%);
+        transform-origin: left;
+    }
+}
